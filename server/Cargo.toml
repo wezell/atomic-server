@@ -95,7 +95,7 @@ version = "0.8"
 
 [dependencies.rustls]
 optional = true
-version = "0.20"
+version = "0.21"
 
 [dependencies.serde]
 features = ["derive"]
